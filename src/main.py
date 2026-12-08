@@ -19,6 +19,7 @@ print("Aplicación:", nombre_aplicacion)
 print("Sistema de inventario iniciado correctamente")
 print("Módulo de gestión de inventario en desarrollo")
 print("Entorno:", entorno)
+print("Módulo de reportes preparado")
 
 
 # Localizar el archivo de materiales
