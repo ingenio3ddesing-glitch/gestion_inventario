@@ -19,7 +19,7 @@ print("Aplicación:", nombre_aplicacion)
 print("Sistema de inventario iniciado correctamente")
 print("Módulo de gestión de inventario en desarrollo")
 print("Entorno:", entorno)
-
+print("Sistema de inventario versión 2")
 
 # Localizar el archivo de materiales
 ruta_materiales = ruta_proyecto / "materiales.txt"
