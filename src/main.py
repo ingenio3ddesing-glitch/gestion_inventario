@@ -16,6 +16,7 @@ nombre_aplicacion = os.getenv("APP_NAME")
 entorno = os.getenv("APP_ENV")
 
 print("Aplicación:", nombre_aplicacion)
+print("Sistema de inventario iniciado correctamente")
 print("Entorno:", entorno)
 
 
