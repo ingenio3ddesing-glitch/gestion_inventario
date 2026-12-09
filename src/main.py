@@ -17,12 +17,6 @@ entorno = os.getenv("APP_ENV")
 
 print("Sistema de inventario versión 2")
 print("Módulo de reportes preparado")
-<<<<<<< HEAD
-print("Sistema de inventario versión 2")
-=======
-print("Módulo de reportes preparado")
-
->>>>>>> caracteristicas
 
 # Localizar el archivo de materiales
 ruta_materiales = ruta_proyecto / "materiales.txt"
