@@ -15,8 +15,10 @@ load_dotenv(ruta_proyecto / ".env")
 nombre_aplicacion = os.getenv("APP_NAME")
 entorno = os.getenv("APP_ENV")
 
+print("Aplicación:", nombre_aplicacion)
 print("Sistema de inventario versión 2")
 print("Módulo de reportes preparado")
+print("Entorno:", entorno)
 
 # Localizar el archivo de materiales
 ruta_materiales = ruta_proyecto / "materiales.txt"
